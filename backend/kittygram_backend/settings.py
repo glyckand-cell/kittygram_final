@@ -17,7 +17,7 @@ ALLOWED_HOSTS = [
 ]
 
 CSRF_TRUSTED_ORIGINS = [
-    'kittygram-docker.nomorepartiesspace.ru',
+    'http://kittygram-docker.nomorepartiesspace.ru',
     'http://localhost:9000',
 ]
 
