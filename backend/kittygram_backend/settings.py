@@ -13,10 +13,11 @@ ALLOWED_HOSTS = [
     '127.0.0.1',
     '89.169.134.242',
     'backend',
+    'kittygram-docker.nomorepartiesspace.ru',
 ]
 
 CSRF_TRUSTED_ORIGINS = [
-    'http://89.169.134.242:9000',
+    'kittygram-docker.nomorepartiesspace.ru',
     'http://localhost:9000',
 ]
 
