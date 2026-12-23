@@ -7,7 +7,7 @@ from rest_framework.test import APIClient
 
 class CatsAPITestCase(TestCase):
     def setUp(self):
-        User = get_user_model()
+        User = get_user_model()  # noqa: N806
         self.user = User.objects.create_user(username='auth_user')
         self.client = APIClient()
         self.client.force_authenticate(user=self.user)
